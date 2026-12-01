@@ -2,12 +2,15 @@
 
 本リポジトリは、以下の論文に関する補足資料（発表ポスター、実験で使用したプロンプト全文および評価データの構築手順）を公開するものです。
 
+**発表ポスター（PDF）**：[poster/SIGAIs2026_poster.pdf](poster/SIGAIs2026_poster.pdf)（SIGAIs 2026 ポスター発表、2026年12月4日、掲示場所 4）
+
 ## 出典
 
 - **論文題目**：学習済み言語モデルが内部にもつ新旧知識の混同の解消
   （*Post-Hoc Resolution of Conflicts between Outdated and Updated Knowledge in Language Models*）
 - **著者**：宗岡 康太，狩野 芳伸（静岡大学 情報学部）
 - **発表**：人工知能学会 第3回計算創律科学研究会（SIG-CSS）（人工知能学会 合同研究会2026 / SIGAIs 2026、2026年12月3日）
+- **ポスター発表**：人工知能学会 合同研究会2026（SIGAIs 2026）、2026年12月4日、掲示場所 4（[ポスター PDF](poster/SIGAIs2026_poster.pdf)）
 
 ## 公開資料一覧
 
